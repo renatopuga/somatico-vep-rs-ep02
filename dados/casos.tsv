@@ -1,0 +1,6 @@
+tumor	normal	arquivo
+WP017	WP018	liftOver_WP017_hg19ToHg38.vcf.gz
+WP019	WP020	liftOver_WP019_hg19ToHg38.vcf.gz
+WP048	WP049	vep_output/liftOver_WP048_hg19ToHg38.vep.filter.vcf
+WP058	WP059	liftOver_WP058_hg19ToHg38.vcf.gz
+WP068	WP069	liftOver_WP068_hg19ToHg38.vcf.gz
