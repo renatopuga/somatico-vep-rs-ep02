@@ -30,9 +30,7 @@ sys.path.insert(0, str(Path.cwd()))
 
 | Parâmetro | O que faz |
 |---|---|
-| `zip_aula` | Caminho do ZIP. Troque se você salvou em outro lugar. |
-| `unzip -nq` | Extrai, preserva arquivos já presentes e reduz a saída. |
-| `-d` | Define a pasta de destino. |
+| `git clone https://github.com/renatopuga/somatico-vep-rs-ep02.git ` | Clona o repositório do github. |
 | `%cd` | Mantém a pasta para as próximas células. |
 | `sys.path.insert` | Inclui a pasta da aula na busca dos módulos Python em `apoio/`. |
 
