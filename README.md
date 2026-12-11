@@ -34,8 +34,6 @@ sys.path.insert(0, str(Path.cwd()))
 | `%cd` | Mantém a pasta para as próximas células. |
 | `sys.path.insert` | Inclui a pasta da aula na busca dos módulos Python em `apoio/`. |
 
-Se salvou o ZIP no Drive, rode a célula opcional abaixo e ajuste `zip_aula`, por exemplo para `/content/drive/MyDrive/somatico-vep-rs-ep02.zip`.
-
 ```python
 from google.colab import drive
 drive.mount("/content/drive")
