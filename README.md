@@ -21,7 +21,7 @@ Aula prática de VEP-rs e CIViC. O dado de partida é o VCF público de um par t
 Escolha CPU. Você pode abrir o notebook [Aula_EP02.ipynb](Aula_EP02.ipynb) ou copiar estas células para um notebook novo.
 
 ```python
-!git clone https://github.com/renatopuga/somatico-vep-rs-ep02
+!git clone https://github.com/renatopuga/somatico-vep-rs-ep02.git
 %cd /content/somatico-vep-rs-ep02
 import sys
 from pathlib import Path
